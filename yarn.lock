@@ -6559,14 +6559,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/apollo-upload-client@npm:19.0.0":
-  version: 19.0.0
-  resolution: "@types/apollo-upload-client@npm:19.0.0"
+"@types/apollo-upload-client@npm:20.0.0":
+  version: 20.0.0
+  resolution: "@types/apollo-upload-client@npm:20.0.0"
   dependencies:
     "@apollo/client": ^4.0.0
     "@types/extract-files": "*"
-    graphql: 14 - 16
-  checksum: ff3be0c31bb48aa51bcd74b2c340fb333c6fccfe9f5215d0c5e665b2745992c8b642a4cabcf1dec3f77ab2cc1feeedd0e41ce8c4b6feef2f4e1e925ff73eac55
+    graphql: ^16.0.0 || ^17.0.0
+  checksum: ab8d5f4bac39ba19c0aec378b43b3aaf68d807bd4eddb507ce02995c6238aba04840a375e3614faad7b2b69839dbed4aaeb78863624787b8ff1f8550aa9a382f
   languageName: node
   linkType: hard
 
@@ -6912,12 +6912,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:22.18.5":
-  version: 22.18.5
-  resolution: "@types/node@npm:22.18.5"
+"@types/node@npm:26.6.12":
+  version: 26.6.12
+  resolution: "@types/node@npm:26.6.12"
   dependencies:
-    undici-types: ~6.21.0
-  checksum: 1b6168f13ac7753eb4e1881858172a24e98d630e2ad0be520bf7a73e50bec41277ae7caf168a62432825f94e4548c5700a218e0b566ca1138431005f2359ac38
+    undici-types: ~8.9.0
+  checksum: 8a60fb9ef2cc2eb47770f5529bfdf13287641417ef86f21162cf98bda8b98558684ac327522ec93647bab6545655587f994bae46b5c4c9359a84e42bf724586a
   languageName: node
   linkType: hard
 
@@ -12307,17 +12307,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"graphql@npm:14 - 16":
-  version: 16.10.0
-  resolution: "graphql@npm:16.10.0"
-  checksum: 969c2d1061d69ad6fe08a7fe642428212b0b8485a2f9b5d8650203eb6c3221479e81ec6a757708f849d84b85afcb3ebc5a8ff2f71778bb66c5e4850f051c170e
-  languageName: node
-  linkType: hard
-
 "graphql@npm:16.5.0":
   version: 16.5.0
   resolution: "graphql@npm:16.5.0"
   checksum: a82a926d085818934d04fdf303a269af170e79de943678bd2726370a96194f9454ade9d6d76c2de69afbd7b9f0b4f8061619baecbbddbe82125860e675ac219e
+  languageName: node
+  linkType: hard
+
+"graphql@npm:^16.0.0 || ^17.0.0":
+  version: 17.1.0
+  resolution: "graphql@npm:17.1.0"
+  checksum: 6983fd4e1afd67ef85e79e2a227ef3bf33000431f0bdae08cc4103fdb9f6e2af73024243a5a378997b0379602197d8784aefc97c3e3957c32555a5da6cddb25c
   languageName: node
   linkType: hard
 
@@ -15778,7 +15778,7 @@ __metadata:
     "@commitlint/cli": 17.0.3
     "@commitlint/config-conventional": 17.0.3
     "@types/jest": 29.2.4
-    "@types/node": 22.18.5
+    "@types/node": 26.6.12
     "@types/react": 18.2.9
     "@typescript-eslint/eslint-plugin": 5.46.1
     "@typescript-eslint/parser": 5.46.1
@@ -15919,7 +15919,7 @@ __metadata:
     "@nestjs/schematics": 9.0.0
     "@nestjs/testing": 9.0.0
     "@types/jest": 29.0.0
-    "@types/node": 22.18.5
+    "@types/node": 26.6.12
     "@typescript-eslint/eslint-plugin": 5.0.0
     "@typescript-eslint/parser": 5.0.0
     eslint: 8.0.1
@@ -16049,14 +16049,14 @@ __metadata:
     "@testing-library/react": 12.1.2
     "@testing-library/react-hooks": 7.0.2
     "@testing-library/user-event": 13.5.0
-    "@types/apollo-upload-client": 19.0.0
+    "@types/apollo-upload-client": 20.0.0
     "@types/blueimp-load-image": 5.16.6
     "@types/chance": 1.1.7
     "@types/encoding-japanese": 2.2.1
     "@types/grecaptcha": 3.0.9
     "@types/js-cookie": 3.0.6
     "@types/lodash.snakecase": 4.1.9
-    "@types/node": 22.18.5
+    "@types/node": 26.6.12
     "@types/react": 18.2.9
     "@types/react-avatar-editor": 13.0.4
     "@types/react-dom": 19.1.9
@@ -20122,10 +20122,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici-types@npm:~6.21.0":
-  version: 6.21.0
-  resolution: "undici-types@npm:6.21.0"
-  checksum: 46331c7d6016bf85b3e8f20c159d62f5ae471aba1eb3dc52fff35a0259d58dcc7d592d4cc4f00c5f9243fa738a11cfa48bd20203040d4a9e6bc25e807fab7ab3
+"undici-types@npm:~8.9.0":
+  version: 8.9.0
+  resolution: "undici-types@npm:8.9.0"
+  checksum: 78c081bf592406e4bb8bbcbd6baa5c395b5998b9a6a22786e6df4bb5bc90a86aaaaa43a447b455d90589c8b5f36a5827942c20d5c7248efb66675feec1a7bb02
   languageName: node
   linkType: hard
 
